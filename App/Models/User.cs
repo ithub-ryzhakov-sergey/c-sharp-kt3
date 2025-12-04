@@ -8,4 +8,3 @@ public class User
     public DateTime DateOfBirth { get; set; }
     public string Email { get; set; } = string.Empty;
 }
-
